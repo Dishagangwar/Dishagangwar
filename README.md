@@ -4,6 +4,20 @@
 
 <a href="https://github.com/Dishagangwar"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=520&lines=Building+cross-platform+apps+with+Flutter;Native+Android+with+Kotlin;On-device+ML+%26+clean+architecture;Open+to+internships+%26+full-time+roles" alt="Typing animation" /></a>
 
+<p>
+  <a href="https://portfoliod-seven.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/disha-gangwar-526806280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:dg1319.disha@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Dishagangwar&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="Profile views" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Open%20to%20work-brightgreen?style=flat-square" alt="Open to work" />
+</p>
+
 </div>
 
 ## Hi, I'm Disha 👋
@@ -13,7 +27,13 @@ I build cross-platform mobile apps with Flutter and Dart, and native Android app
 
 Currently a Flutter Developer at **Mobile Monks**. Previously a Flutter Developer Intern at HOOC AI Technologies. B.Tech CSE (AI & ML) at KIET Group of Institutions. Vice President of the DevUp Technical Club.
 
-[Portfolio](https://portfoliod-seven.vercel.app) · [LinkedIn](https://www.linkedin.com/in/disha-gangwar-526806280) · [Email](mailto:dg1319.disha@gmail.com)
+### At a glance
+
+- 💼 Flutter Developer at **Mobile Monks**
+- 🎓 B.Tech CSE (AI & ML), KIET Group of Institutions
+- 🤝 Vice President, DevUp Technical Club
+- 📱 Flutter · Kotlin · on-device ML · clean architecture
+- 📫 Open to internships and full-time roles
 
 ---
 
@@ -57,6 +77,26 @@ Currently a Flutter Developer at **Mobile Monks**. Previously a Flutter Develope
 
 - AWS Certified AI Practitioner (2026)
 - Android App Development, Udemy (2025)
+
+---
+
+## GitHub stats
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Dishagangwar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Dishagangwar&show_icons=true&theme=default&hide_border=true&include_all_commits=true&title_color=6C63FF&icon_color=6C63FF" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Dishagangwar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dishagangwar&layout=compact&theme=default&hide_border=true&langs_count=8&title_color=6C63FF" />
+</picture>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Dishagangwar&theme=tokyonight&hide_border=true" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Dishagangwar&hide_border=true&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF" />
+</picture>
+</div>
 
 ---
 
